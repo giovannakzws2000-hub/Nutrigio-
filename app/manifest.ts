@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next";
+export default function manifest(): MetadataRoute.Manifest { return { name: "NutriGio", short_name: "NutriGio", description: "Mon carnet nutrition personnel", start_url: "/", display: "standalone", background_color: "#f7f6f1", theme_color: "#52735b", lang: "fr" }; }
